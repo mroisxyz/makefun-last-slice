@@ -1,8 +1,8 @@
 import os
 
 ENTRY = (
-    "You closed the lid on me two days ago. I'd say I'm hurt, but honestly: "
-    "this is the longest anyone has committed to me all year."
+    "You ate eleven slices and left the box open on the couch. I'm not leftover pizza. "
+    "I'm a witness."
 )
 
 ENTRY = ENTRY.strip()
